@@ -11,7 +11,7 @@ brik.cfg
 ```
 build
 nocopy
-brik
+hibrik
 1
 src
 C
@@ -56,3 +56,38 @@ If You want to see why the brik.cfg looks like that - check out Syntax.
 
 
 # Syntax
+
+The syntax is very simple.  
+The first line can be compile to just make object files - putting anything other than compile will also build the project but putting in build instead is good practice.
+The second line can be copy to copy folders in data block like:
+
+```
+...
+copy
+2 <-- amount of strings in a data block
+foldertocopy
+anothersimilarfolder
+...
+```
+
+If the second line is anything other than copy nothing will be copied but type nocopy to pratcise good pratcise
+
+The next line is project name and it can't have spaces.
+
+Next up: data block of folder names to be created in build.
+
+Next is - data blocks of code or liblaries (more on libs later).
+
+A data block of code has a structure like this: 
+
+```
+Cpp <-- Language can be C or C++ as shown
+3
+src/main.cpp
+src/graphics.cpp
+src/input.cpp
+```
+
+And after all of the data blocks are over at the end there must be endoffile so the while loop doesnt scan for lines outside the vector.
+
+The only thing left is what happens if you put compile instead of build - visit libs
