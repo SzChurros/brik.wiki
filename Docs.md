@@ -90,4 +90,4 @@ src/input.cpp
 
 And after all of the data blocks are over at the end there must be endoffile so the while loop doesnt scan for lines outside the vector.
 
-The only thing left is what happens if you put compile instead of build - visit libs
+The only thing left is what happens if you put compile instead of build - visit Libs
