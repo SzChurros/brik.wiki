@@ -94,7 +94,7 @@ The only thing left is what happens if you put compile instead of build - visit 
 
 # Libraries
 
-### Usage
+## Usage
 In the space for code data blocks put a lib block like:
 
 ```
@@ -109,11 +109,15 @@ A valid library has a build folder with .o files.
 
 The library also should give you a header for it to be possible to interact with the library.
 
-### Making
+## Making
 
 Making a library is almost as easy as just changing the first line of brik.cfg to compile.  
 You don't have to create the brik.lib.txt as brik creates it for you.  
 You then put the library project folder in target project's folders thirdparty.
+
+### Other usage of just compiling
+
+If You need to not link with gcc but for example ld linker (looking at SzCzOs) then just compile and not build an executable.
 
 # Extra
 
