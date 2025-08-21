@@ -1,4 +1,4 @@
-## Getting Started
+# Getting Started
 
 So You want to make a simple project.
 
@@ -53,3 +53,6 @@ echo "built program"
 You probably can see how much is the brik.cfg smaller.
 
 If You want to see why the brik.cfg looks like that - check out Syntax.
+
+
+# Syntax
