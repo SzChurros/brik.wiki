@@ -93,3 +93,28 @@ And after all of the data blocks are over at the end there must be endoffile so 
 The only thing left is what happens if you put compile instead of build - visit Libs.
 
 # Libraries
+
+### Usage
+In the space for code data blocks put a lib block like:
+
+```
+...
+lib
+1
+greatwindowinglibrary <-- this should be name of a lib folder in thirdparty
+...
+```
+That adds to the list of linked files all object files that are listed in thirdparty/library/brik.lib.txt.
+A valid library has a build folder with .o files.
+
+The library also should give you a header for it to be possible to interact with the library.
+
+### Making
+
+Making a library is almost as easy as just changing the first line of brik.cfg to compile.  
+You don't have to create the brik.lib.txt as brik creates it for you.  
+You then put the library project folder in target project's folders thirdparty.
+
+# Extra
+
+If You read all that thank you I wrote this at 1 at night.
