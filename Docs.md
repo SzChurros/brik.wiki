@@ -76,7 +76,7 @@ The next line is project name and it can't have spaces.
 
 Next up: data block of folder names to be created in build.
 
-Next is - data blocks of code or liblaries (more on libs later).
+Next is - data blocks of code or libraries (more on libs later).
 
 A data block of code has a structure like this: 
 
@@ -104,7 +104,7 @@ lib
 greatwindowinglibrary <-- this should be name of a lib folder in thirdparty
 ...
 ```
-That adds to the list of linked files all object files that are listed in thirdparty/library/brik.lib.txt.
+That adds to the list of linked files all object files that are listed in 'thirdparty/library/brik.lib'.
 A valid library has a build folder with .o files.
 
 The library also should give you a header for it to be possible to interact with the library.
@@ -112,7 +112,7 @@ The library also should give you a header for it to be possible to interact with
 ## Making
 
 Making a library is almost as easy as just changing the first line of brik.cfg to compile.  
-You don't have to create the brik.lib.txt as brik creates it for you.  
+You don't have to create the brik.lib as brik creates it for you.  
 You then put the library project folder in target project's folders thirdparty.
 
 ### Other usage of just compiling
