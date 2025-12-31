@@ -70,7 +70,7 @@ anothersimilarfolder
 ...
 ```
 
-If the second line is anything other than copy nothing will be copied but type nocopy to pratcise good pratcise
+If the second line is anything other than copy nothing will be copied but nocopy is good pratcise
 
 The next line is project name and it can't have spaces.
 
