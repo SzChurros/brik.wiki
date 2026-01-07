@@ -115,10 +115,16 @@ Making a library is almost as easy as just changing the first line of brik.cfg t
 You don't have to create the brik.lib as brik creates it for you.  
 You then put the library project folder in target project's folders thirdparty.
 
-### Other usage of just compiling
+# Flags
 
-If You need to not link with gcc but for example ld linker (looking at SzCzOs) then just compile and not build an executable.
+Flags are also data blocks.
 
-# Extra
+Example: 
 
-If You read all that thank you I wrote this at 1 at night.
+```brik
+...
+flag
+1
+-lX11
+...
+```
