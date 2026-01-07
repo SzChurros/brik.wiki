@@ -121,7 +121,7 @@ Flags are also data blocks.
 
 Example: 
 
-```brik
+```
 ...
 flag
 1
